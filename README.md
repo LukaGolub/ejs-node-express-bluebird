@@ -90,6 +90,4 @@ All catalog data lives in `data/data.js` as a single object with a `categories` 
 
 `server.js` currently uses a hardcoded session secret. Before deploying this anywhere beyond local development, move the session secret into an environment variable (e.g. `process.env.SESSION_SECRET`) and keep it out of version control.
 
-## License
 
-This project is licensed under the ISC License, as specified in `package.json`.
