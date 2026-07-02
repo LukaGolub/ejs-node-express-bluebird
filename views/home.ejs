@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="hr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BlueBird</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="/public/images/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png" />
+    <link rel="stylesheet" href="/public/styles/style.css" />
+</head>
+
+<body>
+    <div class="main-container">
+        <div class="left-column">
+            <hr class="divider1" />
+            <div class="sidebar">
+
+            </div>
+            <hr class="divider1" />
+            <div class="sidebar">
+                <div class="info">Contact</div>
+                <div class="info">Newsletter</div>
+                <div class="info">Subscribe</div>
+            </div>
+        </div>
+        <div class="right-content">
+            <%- include ('partials/header.ejs') %>
+                <div class="presentation">Comfort meets quality</div>
+                <div class="product-list" id="productList"></div>
+        </div>
+    </div>
+    <%- include ('partials/footer.ejs') %>
+        <script src="/public/scripts/data.js"></script>
+        <script src="/public/scripts/main.js"></script>
+</body>
+
+</html>

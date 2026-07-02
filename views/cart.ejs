@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="hr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BlueBird Cart</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="/public/images/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/public/images/favicon-16x16.png" />
+    <link rel="stylesheet" href="/public/styles/cart.css" />
+    <link rel="stylesheet" href="/public/styles/style.css" />
+</head>
+
+<body>
+    <div class="page-wrapper">
+        <%- include ('partials/header.ejs') %>
+            <div class="cart-section">
+                <div class="cart-box">
+                    <table class="cart-table">
+                        <thead>
+                            <tr>
+                                <th>PRODUCT NAME</th>
+                                <th>QUANTITY</th>
+                            </tr>
+                        </thead>
+                        <tbody id="cart-table-body">
+
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+    </div>
+    <%- include ('partials/footer.ejs') %>
+        <script src="/public/scripts/cart.js"></script>
+</body>
+
+</html>
